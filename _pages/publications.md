@@ -65,6 +65,18 @@ gallery1:
 
 <p style="text-align: center;"> -2026- </p>
 
+Kelly NR, Woods M, <b>Stuart KC</b>, Campbell S, Howie MTM, Rollins LA (2026) Do repeat invasions have the same genetic signature: Using population genetics to manage an active invasion. <i>Biological Invasions</i>, 29(9). 10.1007/s10530-026-03998-x
+<br><br>
+
+Whale JW†, <b>Stuart KC†</b>, Bruce J, Field DL, Pickup M (2026) Genomic adaptation in a keystone sub-alpine forest species: implications for seed sourcing for restoration in a changing climate. <i>Evolutionary Applications</i> 19 (11), e70339. († joint first author) https://doi.org/10.1111/eva.70339
+<br><br>
+
+Schrader J, Le Roux J, Field DL, Weil SS, <b>Stuart KC</b>, Liu H, Zwiener VP, Pickup M, Carlucci MB (2026) Linking traits and genomics to predict fragmentation-driven extinction. <i>Trends in Ecology & Evolution</i>, Volume 41, Issue 12p1144-1153.  10.1016/j.tree.2026.09.001
+<br><br>
+
+HZ Tan, <b>Stuart KC</b>, Guhlin J, Vi T, Patel S, Duntsch L, Brekke P, Ewen JG, Santure AW (2026) Genome-wide homozygosity predicts inbreeding depression in the hihi/stitchbird (Notiomystis cincta) better than realised load. <i>Evolutionary Applications</i>, 19 (5), e70252. https://doi.org/10.1111/eva.70252
+<br><br>
+
 Atsawawaranunt K, <b>Stuart KC</b>, Whibley A, Ewart KM, Rollins LA, Johnson RN, Santure AW (2025) Missing or mis-telling the story? Trade-offs for restriction-site associated compared to whole genome sequencing. <i>Molecular Ecology</i>, 35(2), e70211.  <a href="https://doi.org/10.1111/mec.70211">https://doi.org/10.1111/mec.70211</a> <br><br>
 
 <b>Stuart KC</b>, Oomen R, Tigano A, Wellenreuther M, Wold J, Field DL, Mérot C (2025) A Beginner’s Guide to Structural Variants in Eco-Evolutionary Population Genomics: Everything You Wanted to Know. <i>Molecular Ecology (invited review)</i>, 35 (2), e70216. <a href="https://doi.org/10.1111/mec.70216">https://doi.org/10.1111/mec.70216</a> <br><br>
