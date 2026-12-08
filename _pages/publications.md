@@ -77,9 +77,9 @@ Schrader J, Le Roux J, Field DL, Weil SS, <b>Stuart KC</b>, Liu H, Zwiener VP, P
 HZ Tan, <b>Stuart KC</b>, Guhlin J, Vi T, Patel S, Duntsch L, Brekke P, Ewen JG, Santure AW (2026) Genome-wide homozygosity predicts inbreeding depression in the hihi/stitchbird (Notiomystis cincta) better than realised load. <i>Evolutionary Applications</i>, 19 (5), e70252. https://doi.org/10.1111/eva.70252
 <br><br>
 
-Atsawawaranunt K, <b>Stuart KC</b>, Whibley A, Ewart KM, Rollins LA, Johnson RN, Santure AW (2025) Missing or mis-telling the story? Trade-offs for restriction-site associated compared to whole genome sequencing. <i>Molecular Ecology</i>, 35(2), e70211.  <a href="https://doi.org/10.1111/mec.70211">https://doi.org/10.1111/mec.70211</a> <br><br>
+Atsawawaranunt K, <b>Stuart KC</b>, Whibley A, Ewart KM, Rollins LA, Johnson RN, Santure AW (2026) Missing or mis-telling the story? Trade-offs for restriction-site associated compared to whole genome sequencing. <i>Molecular Ecology</i>, 35(2), e70211.  <a href="https://doi.org/10.1111/mec.70211">https://doi.org/10.1111/mec.70211</a> <br><br>
 
-<b>Stuart KC</b>, Oomen R, Tigano A, Wellenreuther M, Wold J, Field DL, Mérot C (2025) A Beginner’s Guide to Structural Variants in Eco-Evolutionary Population Genomics: Everything You Wanted to Know. <i>Molecular Ecology (invited review)</i>, 35 (2), e70216. <a href="https://doi.org/10.1111/mec.70216">https://doi.org/10.1111/mec.70216</a> <br><br>
+<b>Stuart KC</b>, Oomen R, Tigano A, Wellenreuther M, Wold J, Field DL, Mérot C (2026) A Beginner’s Guide to Structural Variants in Eco-Evolutionary Population Genomics: Everything You Wanted to Know. <i>Molecular Ecology (invited review)</i>, 35 (2), e70216. <a href="https://doi.org/10.1111/mec.70216">https://doi.org/10.1111/mec.70216</a> <br><br>
 
 <p style="text-align: center;"> -2025- </p>
 
