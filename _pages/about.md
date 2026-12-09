@@ -48,7 +48,7 @@ I am redefining how we study genetic differences between individuals. As whole g
   <div style="flex: 1; font-size: 0.9em;">
        <strong>My recent research highlights:</strong><br><br>
     <ul style="padding-left: 1.5em; padding-right: 1.5em; margin-top: 0.2em; list-style-type: none;">
-      <li>❯ Structural variation in eco-evolutionary genomics (<a href="https://www.authorea.com/doi/full/10.22541/au.174853973.36642913/v1">Stuart et al., 2025</a>)</li><br>
+      <li>❯ Structural variation in eco-evolutionary genomics (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70216">Stuart et al., 2026</a>) (<a href="https://books.google.com.au/books?hl=en&lr=&id=-DaxEQAAQBAJ&oi=fnd&pg=PA43&dq=info:8hq09laARWkJ:scholar.google.com&ots=-_-iPVSYW0&sig=h7EyRRlX25z3V51eEO-pET0fesI&redir_esc=y#v=onepage&q&f=false">Stuart et al., 2025</a>)</li><br>
       <li>❯ Heterozygous structural variants uniquely impact lifetime fitness (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.17631">Stuart et al., 2024</a>)</li><br>
       <li>❯ Population history shapes relative diversity levels between SVs and SNPs (<a href="https://academic.oup.com/mbe/article/40/3/msad046/7052962">Stuart et al., 2023a</a>)</li><br>
     </ul>
@@ -56,16 +56,16 @@ I am redefining how we study genetic differences between individuals. As whole g
 
  <!-- Right side: image and caption -->
 <div style="flex: 1; text-align: center;">
-  <a href="https://www.authorea.com/doi/full/10.22541/au.174853973.36642913/v1" target="_blank" rel="noopener noreferrer" style="display: block; max-width: 600px; margin: 0 auto;">
+  <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70216" target="_blank" rel="noopener noreferrer" style="display: block; max-width: 600px; margin: 0 auto;">
     <img
-      src="https://www.authorea.com/users/928924/articles/1300295/master/file/figures/image4/image4.png"
+      src="https://onlinelibrary.wiley.com/cms/asset/77bebdfc-08ed-4b17-a053-8218616a6ebf/mec70216-fig-0004-m.jpg"
       alt="Subclassifications of different structural variants (SVs)"
       style="width: 100%; height: auto; display: block;"
     >
   </a>
   <div style="font-size: 0.9em; margin-top: 0; line-height: 1.2; max-width: 600px; margin-left: auto; margin-right: auto; text-align: center;">
     <strong>
-      <a href="https://www.authorea.com/doi/full/10.22541/au.174853973.36642913/v1" target="_blank" rel="noopener noreferrer">Figure 3</a> | Subclassifications of different structural variants (SVs)
+      <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70216" target="_blank" rel="noopener noreferrer">Figure 3</a> | Subclassifications of different structural variants (SVs)
     </strong> that may need to be considered when conducting analysis, as they could impact pattern inference of different eco evolutionary processes.
   </div>
 </div>
@@ -89,10 +89,10 @@ Understanding evolutionary processes and the distribution of genetic diversity i
 
 <!-- Right side: image and caption -->
 <div style="flex: 1; text-align: center;">
-  <a href="https://www.nature.com/articles/s41437-024-00711-3" target="_blank" rel="noopener noreferrer" style="display: block; max-width: 600px; margin: 0 auto;">
+  <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/eva.70339" target="_blank" rel="noopener noreferrer" style="display: block; max-width: 600px; margin: 0 auto;">
     <img
-      src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41437-024-00711-3/MediaObjects/41437_2024_711_Fig1_HTML.png?as=webp"
-      alt="Linkage map of the hihi"
+      src="https://onlinelibrary.wiley.com/cms/asset/31bc9e4c-dcb1-4155-a240-8cc6167bf6f1/eva70339-fig-0004-m.jpg"
+      alt="Alpine Ash local adaptation and parallel genetic-climate signatures"
       style="width: 100%; height: auto; display: block;"
     >
   </a>
@@ -109,6 +109,8 @@ Understanding evolutionary processes and the distribution of genetic diversity i
     <ul style="padding-left: 1.5em; padding-right: 1.5em; margin-top: 0.2em; list-style-type: none;">
       <li>❯ Shaping diversity and evolutionary resilience in native seed production areas (<a href="https://www.greeningaustralia.org.au/how-plant-dna-will-help-shape-the-future-of-native-seed-production-areas/">forthcoming</a>)</li><br>
       <li>❯ Managing inbreeding within endangered Hihi populations (<a href="https://www.nature.com/articles/s41437-024-00711-3">Tan et al., 2024</a>) (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.17631">Stuart et al., 2024a</a>) (<a href="https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.70024">Tan et al., 2025</a>) </li><br>
+      <li>❯ Alpine Ash conservation genetics (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/eva.70339">Whale & Stuart et al., 2026</a>) </li><br>
+      <li>❯ Conservation genetics for population managment (<a href="https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(26)00239-9">Schrader et al., 2026</a>) </li><br>
     </ul>
   </div>
 
@@ -200,6 +202,7 @@ I use population genomics and evolutionary principles to directly inform conserv
     <ul style="padding-left: 1.5em; padding-right: 1.5em; margin-top: 0.2em; list-style-type: none;">
       <li>❯ Genomic applications in invasion biology (<a href="https://academic.oup.com/gbe/article/16/1/evad230/7477876">McGaughran & Dhami et al. 2024</a>) (<a href="https://books.google.com.au/books?hl=en&lr=&id=34XmEAAAQBAJ&oi=fnd&pg=PA286&dq=info:3CbH7nO0hDAJ:scholar.google.com&ots=upS-UrtlYs&sig=2Qi5byw3YHLMNM0tewDISpqZfPg&redir_esc=y#v=onepage&q&f=false">Stuart et al. 2023c</a>)</li><br>
       <li>❯ Genomic-informed deer management in the Illawarra region (<a href="https://www.publish.csiro.au/WR/WR22128">Li-Williams & Stuart et al., 2023</a>)  </li><br>
+      <li>❯ Management of acitve starling invasion front (<a href="https://link.springer.com/article/10.1007/s10530-026-03998-x">Kelly et al., 2026</a>)  </li><br>
     </ul>
   </div>
 
