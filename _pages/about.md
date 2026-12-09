@@ -98,7 +98,7 @@ Understanding evolutionary processes and the distribution of genetic diversity i
   </a>
   <div style="font-size: 0.9em; margin-top: 0; line-height: 1.2; max-width: 600px; margin-left: auto; margin-right: auto; text-align: center;">
     <strong>
-      <a href="https://www.nature.com/articles/s41437-024-00711-3" target="_blank" rel="noopener noreferrer">Figure 1</a> | Linkage map of the Hihi
+      <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/eva.70339" target="_blank" rel="noopener noreferrer">Figure 4</a> | Associations between spatial genetic patterns and environmental drivers in mainland Alpine Ash popoulations, and signals of parallel adaptive patterns across the Tasmanian range.
     </strong> to better predict translocation and breeding outcomes of this entirely managed species.
   </div>
 </div>
@@ -107,7 +107,7 @@ Understanding evolutionary processes and the distribution of genetic diversity i
   <div style="flex: 1; font-size: 0.9em;">
        <strong>My recent research highlights:</strong><br><br>
     <ul style="padding-left: 1.5em; padding-right: 1.5em; margin-top: 0.2em; list-style-type: none;">
-      <li>❯ Shaping diversity and evolutionary resilience in native seed production areas (<a href="https://www.greeningaustralia.org.au/how-plant-dna-will-help-shape-the-future-of-native-seed-production-areas/">forthcoming</a>)</li><br>
+      <li>❯ Shaping diversity and evolutionary resilience in native seed production areas (<a href="https://www.authorea.com/doi/pdf/10.22541/au.177282025.58146168/v1">Stuart et al. 2026</a>)</li><br>
       <li>❯ Managing inbreeding within endangered Hihi populations (<a href="https://www.nature.com/articles/s41437-024-00711-3">Tan et al., 2024</a>) (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/mec.17631">Stuart et al., 2024a</a>) (<a href="https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.70024">Tan et al., 2025</a>) </li><br>
       <li>❯ Alpine Ash conservation genetics (<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/eva.70339">Whale & Stuart et al., 2026</a>) </li><br>
       <li>❯ Conservation genetics for population managment (<a href="https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(26)00239-9">Schrader et al., 2026</a>) </li><br>
@@ -216,9 +216,9 @@ I use population genomics and evolutionary principles to directly inform conserv
 
 **Genomic diveristy & variation: Future research directions**
 <div style="font-size: 0.8em;">
-❯ Kangaroo paws, hybird zones, and strucutral variants. <br>
+❯ Kangaroo paws, hybrid zones, and strucutral variants. <br>
 ❯ Detecting population genetic variation in eDNA. <br>
-❯ Population genomics of Australian native plants. This includes emerging work in seed production areas (SPAs), where we ask whether genetic diversity—neutral and functional—can predict restoration outcomes and population resilience.<br>
+❯ Population genomics of Australian native plants. This includes emerging work in seed production areas (SPAs), where we ask whether genetic diversity (neutral and functional) can predict restoration outcomes and population resilience.<br>
 
   
 <div style="display: flex; align-items: flex-start; gap: 0.5em;">
